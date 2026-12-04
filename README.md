@@ -152,7 +152,7 @@ Step by step:
 
 ## 9. Project structure
 ```text
-ghosttext-kiro-starter/
+ghosttext/
 ├── content/            # one JSON file per page (100, 200 ... 888)
 ├── src/
 │   ├── core/           # logic with no DOM: layout, render, nav, signal decay, ledger, share card, demo
@@ -175,8 +175,8 @@ ghosttext-kiro-starter/
 You need [Node.js](https://nodejs.org) 20.6 or newer.
 
 ```bash
-git clone https://github.com/vikassharma270907-alt/my-kiroween-app.git
-cd my-kiroween-app/ghosttext-kiro-starter
+git clone https://github.com/vikassharma270907-alt/ghosttext.git
+cd ghosttext
 npm install
 npm run dev      # opens http://localhost:5173 (builds the page pack first)
 npm run check    # typecheck, design check, page validation, 18 properties, secret scan
@@ -243,8 +243,8 @@ The live site is a free **Render static site**, described in [render.yaml](./ren
 - **Security headers:** a strict Content Security Policy (only Open-Meteo and Google Fonts are allowed as
   outside sources), `nosniff`, `no-referrer`, and camera, microphone and geolocation turned off.
 
-To deploy your own copy: in the Render dashboard choose **New > Static Site**, pick this repository, set
-**Root Directory** to `ghosttext-kiro-starter`, and use the build command and publish directory above.
+To deploy your own copy: in the Render dashboard choose **New > Static Site**, pick this repository, leave
+**Root Directory** empty, and use the build command and publish directory above.
 
 ## 14. Data honesty and credits
 - **Only weather is live.** It comes from [Open-Meteo](https://open-meteo.com) under CC BY 4.0.
