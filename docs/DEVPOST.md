@@ -25,7 +25,7 @@ the design system. Six v1 hooks run tests and lint on save, validate pages, scan
 before any agent commit, check new UI against the design system, regenerate the ledger when tasks change and
 offer a pre-submit check. Two hand-rolled MCP servers let Kiro render pages and query the ledger. Custom
 planner, builder and reviewer agents (with Crew versions) split the work. Vite, TypeScript, no framework, a
-hand-written service worker, Open-Meteo for weather, Netlify with a strict CSP.
+hand-written service worker, Open-Meteo for weather, and a Render static site with a strict CSP.
 
 Disclosure: the first spec, the initial steering files and two legacy hooks began as a starter kit drafted
 outside Kiro (`START_HERE.md`). Kiro then ran that spec task by task.
@@ -49,4 +49,4 @@ with its original timestamp, so it arrives tagged CACHED and keeps ageing, and a
 shows how little data each visit used.
 
 ## Built with
-kiro, typescript, vite, vitest, fast-check, service-worker, open-meteo, netlify, mcp
+kiro, typescript, vite, vitest, fast-check, service-worker, open-meteo, render, mcp
