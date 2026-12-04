@@ -16,3 +16,10 @@ scripts/antigravity-sync.cmd
 scripts/ralph/
 .github/workflows/ci.yml
 # Never ignore .kiro/ — judges review specs, steering and hooks.
+
+# Merged from my-kiroween-app: keep env files and coverage out.
+.env
+.env.*
+!.env.example
+coverage/
+Thumbs.db
